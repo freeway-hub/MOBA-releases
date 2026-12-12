@@ -1,0 +1,11 @@
+[INFO  moba::render::gpu] GPU: AMD Radeon RX 5700 XT (Dx12)
+[DEBUG moba::render] renderer: device ready after 223 ms
+[DEBUG moba::render] renderer: interface ready after 285 ms
+[DEBUG moba::animation::library] duplicate animation clip 'A_TPose' ignored
+[DEBUG moba::assets] assets: models and animations ready after 713 ms
+[DEBUG moba::assets::icons] no art yet for: flowing_strikes, moonless_hunt, echo_wave, iron_guard, shockfall, rising_dragon, shadow_fang, eclipse_rend, night_slip, eclipse, echo_strike, iron_will, shadowstep, sever, splash_martial, splash_shadow, mode_standard, mode_training, mode_coliseum, mode_duel, mode_coop, ui_lock, ui_close, ui_exit, ui_settings, ui_invite, ui_add_friend, ui_check, ui_element_arcane, ui_element_fire, ui_element_water, ui_element_earth, ui_element_wind, ui_element_martial, ui_element_shadow
+[DEBUG moba::assets] assets: font and icons ready after 760 ms
+[DEBUG moba::assets] assets: vfx textures ready after 849 ms
+[INFO  moba::assets] loaded mannequin (8546 vertices, 65 joints), 9 characters, 125 animation clips, 173 icons, 21 vfx textures
+[DEBUG moba::render] renderer: world passes ready after 49669 ms
+[INFO  moba::app] startup: upload 49300 ms, first screen 19 ms
