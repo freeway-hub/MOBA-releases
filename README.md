@@ -1,14 +1,14 @@
-# MOBA — builds de teste
+# Aether Online — builds de teste
 
-Só as builds do jogo, sem código-fonte. O jogo se atualiza sozinho ao abrir.
+O Aether Online se atualiza sozinho ao abrir. Se você já instalou o jogo, pode continuar usando seu atalho antigo.
 
 ## Instalar (só na primeira vez)
 
-1. Baixe o ZIP: **[MOBA-releases-main.zip](https://github.com/freeway-hub/MOBA-releases/archive/refs/heads/main.zip)**
-2. Extraia para uma pasta sua (por exemplo `Documentos\MOBA`).
-3. Abra `game\moba.exe`. Se o Windows avisar ("O Windows protegeu o computador"), clique em **Mais informações → Executar assim mesmo**.
+1. Baixe o ZIP: **[Aether Online para Windows (ZIP)](https://github.com/freeway-hub/MOBA-releases/archive/refs/heads/main.zip)**
+2. Extraia para uma pasta sua (por exemplo `Documentos\Aether Online`).
+3. Abra `game\Aether Online.exe`.
 
-Depois disso é só abrir o `moba.exe`. Quando sair uma build nova, ele baixa só o que mudou e reabre sozinho.
+Se a sua instalação ainda tem o nome antigo, abra `game\moba.exe`. A atualização instala o novo executável e mantém esse atalho funcionando. Preserve a pasta do jogo para manter suas configurações, personagem e amigos.
 
 ## Servidor
 
